@@ -7,6 +7,12 @@
    (?v=… bei /js/news-data.js), sonst zeigen Browser bis zu 10 Minuten die alte Liste. */
 window.CZ_NEWS = [
   {
+    date: "2026-11-23",
+    slug: "bitcoin-zweijahrestief-chainflip-binance",
+    title: "Bitcoin auf Zweijahrestief – dazu Chainflip-Hack und die Spur der Binance-Beute",
+    teaser: "Bitcoin fiel am Samstag bis auf 55'130 Dollar und erholte sich wieder über 61'000. Dazu: 12 Millionen bei Chainflip gestohlen, Gerichtsbeschluss gegen die Binance-Hacker, Neues zum Optimizely-Angriff und eine Betrugsmasche mit der SNB."
+  },
+  {
     date: "2026-11-19",
     slug: "bitcoin-viermonatstief-optimizely-hack",
     title: "Bitcoin auf Viermonatstief – und Krypto-Diebescode auf 178 Websites",
