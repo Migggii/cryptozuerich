@@ -7,6 +7,12 @@
    (?v=… bei /js/news-data.js), sonst zeigen Browser bis zu 10 Minuten die alte Liste. */
 window.CZ_NEWS = [
   {
+    date: "2026-11-28",
+    slug: "bankenpleite-united-fidelity-bitcoin-etf",
+    title: "US-Bankenpleite United Fidelity: Was dahintersteckt – und was sie für dich bedeutet",
+    teaser: "Die US-Bank United Fidelity ist geschlossen, die Kunden sind geschützt. Was passiert ist, warum es keinen Krypto-Bezug gibt und was du daraus lernen kannst. Dazu: erster Schweizer Bitcoin-ETF, Bitcoin unter 60'000 und neue Sicherheitsvorfälle."
+  },
+  {
     date: "2026-11-23",
     slug: "bitcoin-zweijahrestief-chainflip-binance",
     title: "Bitcoin auf Zweijahrestief – dazu Chainflip-Hack und die Spur der Binance-Beute",
