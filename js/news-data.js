@@ -7,6 +7,12 @@
    (?v=… bei /js/news-data.js), sonst zeigen Browser bis zu 10 Minuten die alte Liste. */
 window.CZ_NEWS = [
   {
+    date: "2026-12-01",
+    slug: "maerki-baumann-datenleck-ki-krypto",
+    title: "Datenleck bei Zürcher Privatbank Maerki Baumann – dazu der KI-Schreck um Verschlüsselung",
+    teaser: "Bei der Zürcher Privatbank Maerki Baumann wurden über einen IT-Dienstleister Kunden- und Mitarbeiterdaten gestohlen. Was bestätigt ist, was nur behauptet wird und wie du dich vor Betrügern schützt. Dazu: der KI-Verschlüsselungsschreck, Bitcoin nach dem schwächsten Monat seit 2022 und neue Sicherheitsvorfälle."
+  },
+  {
     date: "2026-11-28",
     slug: "bankenpleite-united-fidelity-bitcoin-etf",
     title: "US-Bankenpleite United Fidelity: Was dahintersteckt – und was sie für dich bedeutet",
