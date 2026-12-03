@@ -7,6 +7,12 @@
    (?v=… bei /js/news-data.js), sonst zeigen Browser bis zu 10 Minuten die alte Liste. */
 window.CZ_NEWS = [
   {
+    date: "2026-12-03",
+    slug: "bitcoin-einbruch-quanten-ki-warnung",
+    title: "Bitcoin bricht auf 51'000 Dollar ein – was hinter der Quanten- und KI-Warnung steckt",
+    teaser: "Bitcoin fiel am Donnerstag auf den tiefsten Stand seit 2024, rund 1,8 Milliarden Dollar Positionen wurden liquidiert. Auslöser waren Warnungen von NSA und Tech-Konzernen vor Verschlüsselungsrisiken. Was bestätigt ist, was nicht, und was du jetzt tun kannst."
+  },
+  {
     date: "2026-12-01",
     slug: "maerki-baumann-datenleck-ki-krypto",
     title: "Datenleck bei Zürcher Privatbank Maerki Baumann – dazu der KI-Schreck um Verschlüsselung",
