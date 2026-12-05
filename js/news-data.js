@@ -7,6 +7,12 @@
    (?v=… bei /js/news-data.js), sonst zeigen Browser bis zu 10 Minuten die alte Liste. */
 window.CZ_NEWS = [
   {
+    date: "2026-12-05",
+    slug: "e-evidence-threema-proton-bitcoin",
+    title: "Liefern Threema und Proton jetzt Daten an die EU? Der Faktencheck – dazu Bitcoin unter 41'000",
+    teaser: "Auf X heisst es, der Bundesrat zwinge Schweizer Dienste, Chats und E-Mails direkt an EU-Behörden zu liefern. Was der Bundesrat wirklich beschlossen hat, was offen ist und was das für deine Privatsphäre heisst. Dazu: Bitcoin fällt unter 41'000 Dollar."
+  },
+  {
     date: "2026-12-03",
     slug: "bitcoin-einbruch-quanten-ki-warnung",
     title: "Bitcoin bricht auf 51'000 Dollar ein – was hinter der Quanten- und KI-Warnung steckt",
