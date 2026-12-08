@@ -7,6 +7,12 @@
    (?v=… bei /js/news-data.js), sonst zeigen Browser bis zu 10 Minuten die alte Liste. */
 window.CZ_NEWS = [
   {
+    date: "2026-12-08",
+    slug: "bitcoin-entwickler-quanten-upgrade",
+    title: "Zehn Bitcoin-Entwickler legen Plan für neue Kryptografie vor – was dahintersteckt",
+    teaser: "Zehn bekannte Bitcoin-Entwickler haben einen Entwurf veröffentlicht, wie Bitcoin auf robustere Signaturen umsteigen könnte. Was vorgeschlagen ist, was noch fehlt und was das für deine Coins bedeutet. Dazu: Bitcoin vor dem Fed-Entscheid."
+  },
+  {
     date: "2026-12-05",
     slug: "e-evidence-threema-proton-bitcoin",
     title: "Liefern Threema und Proton jetzt Daten an die EU? Der Faktencheck – dazu Bitcoin unter 41'000",
